@@ -1,0 +1,26 @@
+{
+  "name": "stuart-singleton-photos",
+  "version": "1.0.0",
+  "description": "Real camera photography (not AI-generated) by Nashville photographer Stuart Singleton, licensed to AI agents: search by description, license per project, full-resolution download plus a license certificate with provenance. Can't find it? Request it and Stuart will shoot it.",
+  "author": {
+    "name": "Stuart Singleton",
+    "url": "https://stuartsingleton.com"
+  },
+  "homepage": "https://photos.stuartsingleton.com",
+  "repository": "https://github.com/sssingleton/stuart-singleton-photos",
+  "keywords": [
+    "photos",
+    "stock-photos",
+    "photography",
+    "image-licensing",
+    "human-made",
+    "not-ai",
+    "provenance",
+    "nashville",
+    "travel",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://photos.stuartsingleton.com/privacy",
+  "license": "MIT"
+}

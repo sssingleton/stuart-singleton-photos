@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "stuart-singleton-photos": { "type": "http", "url": "https://photos.stuartsingleton.com/mcp" }
+  }
+}

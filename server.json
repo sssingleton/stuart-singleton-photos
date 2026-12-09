@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.stuartsingleton/photos",
+  "title": "Stuart Singleton Photos",
+  "description": "Real camera photos (not AI) licensed to agents: search, license per project, full-res + certificate.",
+  "websiteUrl": "https://photos.stuartsingleton.com",
+  "repository": {
+    "url": "https://github.com/sssingleton/stuart-singleton-photos",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://photos.stuartsingleton.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://stuartsingleton.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}

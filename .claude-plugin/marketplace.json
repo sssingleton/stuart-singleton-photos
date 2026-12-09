@@ -1,0 +1,15 @@
+{
+  "name": "stuart-singleton-photos",
+  "owner": {
+    "name": "Stuart Singleton",
+    "url": "https://stuartsingleton.com"
+  },
+  "plugins": [
+    {
+      "name": "stuart-singleton-photos",
+      "source": "./",
+      "description": "Real camera photos (not AI-generated) licensed to AI agents, with provenance and a license certificate."
+    }
+  ],
+  "description": "Real camera photography by Stuart Singleton, licensed to AI agents."
+}
