@@ -82,6 +82,20 @@ send it as `Authorization: Bearer <key>`, or pass it as `api_key` in tool argume
 Prices come from the live server (`list_license_tiers`) and may change; a license keeps the terms it was issued with.
 No tier allows AI or machine-learning training, logos or trademarks, or reselling or redistributing the file itself.
 
+## may_illustrate: what a photo can honestly stand for
+
+Every photo carries a `may_illustrate` line: one plain sentence saying what the image can honestly illustrate and,
+when needed, what it must not be used to imply. For example, photo 584:
+
+> A real resort hotel in San Juan; tropical travel, vacation, coastal architecture. Not a specific hotel brand or a guest's experience.
+
+Two flags go with it: `contains_signage` and `identifiable_business`. When either is true, the line ends with
+"Don't use to imply the business endorses anything."
+
+**Agents should respect it:** don't use a photo to suggest that a brand or business endorses something, or to stand
+for a specific business or a real person's own experience. The fields are in `search_photos` results, `get_photo`,
+the REST equivalents, license responses and the license certificate.
+
 ## Provenance
 
 Every license certificate names the tier, the licensee, the photo and the date, and states that the photo is human
